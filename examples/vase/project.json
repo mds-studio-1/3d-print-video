@@ -1,0 +1,36 @@
+{
+  "model": "files/demo-vase.stl",
+  "name": "vase",
+  "style": "dynamic",
+  "palette": "Night blue",
+  "font": "Unbounded",
+  "motion": {
+    "type": "print"
+  },
+  "look": {
+    "variants": [
+      "#ff7f50",
+      "#7ad1c0"
+    ]
+  },
+  "blocks": [
+    {
+      "role": "title",
+      "text": "Spiral vase"
+    },
+    {
+      "role": "subtitle",
+      "text": "Printed to match your room"
+    },
+    {
+      "role": "price",
+      "text": "Three colours"
+    },
+    {
+      "role": "cta",
+      "text": "Pick your colour"
+    }
+  ],
+  "lang": "en",
+  "sound": "lively"
+}
