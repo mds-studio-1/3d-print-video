@@ -1,0 +1,52 @@
+{
+  "model": "files/box.stl",
+  "name": "box",
+  "palette": "Tone on tone",
+  "font": "Golos Text",
+  "motion": {
+    "type": "swing",
+    "angle": 20
+  },
+  "pose": {
+    "pitch": 28,
+    "yaw": 205
+  },
+  "look": {
+    "color": "#f6f5f2"
+  },
+  "blocks": [
+    {
+      "role": "title",
+      "text": "Opens with one finger"
+    },
+    {
+      "role": "subtitle",
+      "text": "The hinge prints in place"
+    },
+    {
+      "role": "cta",
+      "text": "Order now"
+    }
+  ],
+  "moves": [
+    {
+      "parts": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "axis": "x",
+      "at": [
+        0,
+        0,
+        12
+      ],
+      "from": -180,
+      "to": -70
+    }
+  ],
+  "sound": "lively",
+  "style": "dynamic",
+  "lang": "en"
+}
