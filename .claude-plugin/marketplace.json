@@ -1,0 +1,14 @@
+{
+  "name": "3d-print-video",
+  "description": "Promo videos for 3D-printed products, straight from the 3D model.",
+  "owner": {
+    "name": "3D Print Video"
+  },
+  "plugins": [
+    {
+      "name": "3d-print-video",
+      "source": "./",
+      "description": "Promo videos for 3D-printed products, made from the STL or 3MF."
+    }
+  ]
+}

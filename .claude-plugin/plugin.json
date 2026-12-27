@@ -1,0 +1,20 @@
+{
+  "name": "3d-print-video",
+  "version": "1.0.0",
+  "description": "Promo videos for 3D-printed products, made from the STL or 3MF. Answer a few questions, approve the preview, get vertical and horizontal MP4s with sound, covers and a website block.",
+  "license": "MIT",
+  "keywords": [
+    "3d-printing",
+    "stl",
+    "3mf",
+    "video",
+    "product-video",
+    "motion-design",
+    "marketing",
+    "tiktok",
+    "reels"
+  ],
+  "author": {
+    "name": "3D Print Video"
+  }
+}
