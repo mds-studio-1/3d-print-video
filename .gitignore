@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# rendered from the examples
+examples/**/*.mp4
+examples/**/*.jpg
+examples/**/*.wav
+examples/**/site*/
+examples/vase/files/
