@@ -1,3 +1,5 @@
+<img src="docs/logo.png" width="140" alt="An orange 3D-printed play button">
+
 # 3D Print Video
 
 **Turn an STL into a promo video. Answer a few questions in Claude Code, get films ready for Reels, TikTok, Shorts and your website.**

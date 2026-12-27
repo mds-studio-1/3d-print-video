@@ -1,3 +1,5 @@
+<img src="docs/logo.png" width="140" alt="Оранжевая кнопка play, напечатанная на 3D-принтере">
+
 # 3D Print Video
 
 **Рекламный ролик прямо из STL. Ответьте на несколько вопросов в Claude Code и получите видео для Reels, TikTok, Shorts и сайта.**
